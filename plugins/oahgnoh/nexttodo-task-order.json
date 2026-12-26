@@ -1,0 +1,22 @@
+{
+  "name": {
+    "zh": "事序（四象限）",
+    "en": "Task Order (Quadrants)"
+  },
+  "description": {
+    "zh": "按标星和截止日期把事项分到四象限，也可以拖动调整优先级",
+    "en": "Group tasks into four quadrants by star and due date, or drag to pin a priority"
+  },
+  "author": {
+    "name": "DeepSeekH"
+  },
+  "categories": [
+    "view",
+    "focus"
+  ],
+  "screens": [
+    "computer",
+    "phone"
+  ],
+  "added": "2026-12-26"
+}
